@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Endangered Animals</string>
+
+    <string name="elephant">African Forest Elephant</string>
+    <string name="leopard">Amur Leopard</string>
+    <string name="axoloti">Axoloti</string>
+    <string name="rhino">Javan rhino</string>
+    <string name="gorilla">Mountain Gorilla</string>
+    <string name="pangolin">pangolin</string>
+    <string name="saola">Soala</string>
+    <string name="tiger">Sunda Island Tiger</string>
+    <string name="orangutan">Tapanuli Orangutan</string>
+    <string name="vaquita">Vaquita</string>
+</resources>
